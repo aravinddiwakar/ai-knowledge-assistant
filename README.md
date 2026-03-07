@@ -59,6 +59,13 @@ Answer + Source Citations
 
 ---
 
+## Architecture Diagram
+
+![AI Knowledge Assistant Architecture](architecture-diagram.png)
+
+---
+---
+
 ## Product Design Considerations
 
 How should AI assistants present citations to build trust?
