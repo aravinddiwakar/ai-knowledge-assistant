@@ -42,30 +42,12 @@ A retrieval-augmented AI assistant that combines semantic search with LLM reason
 • Retrieval-based responses with citations
 
 ---
-
-## Architecture
-
-User Query
-↓
-Retriever
-↓
-Vector Database (Chroma)
-↓
-Relevant Document Chunks
-↓
-LLM (DeepSeek via Ollama)
-↓
-Answer + Source Citations
-
----
-
 ## Architecture Diagram
 
 <p align="center">
   <img src="architecture-diagram.png" width="700">
 </p>
 
----
 ---
 
 ## Product Design Considerations
