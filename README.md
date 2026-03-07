@@ -61,7 +61,9 @@ Answer + Source Citations
 
 ## Architecture Diagram
 
-![AI Knowledge Assistant Architecture](architecture-diagram.png)
+<p align="center">
+  <img src="architecture-diagram.png" width="700">
+</p>
 
 ---
 ---
