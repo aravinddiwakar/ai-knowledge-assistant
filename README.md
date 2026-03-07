@@ -1,35 +1,89 @@
 # AI Knowledge Assistant
 
-A document intelligence system that enables users to query their knowledge base using natural language.
+## Overview
 
-## Problem
+An AI-powered knowledge assistant designed to help users query and retrieve information from document collections using semantic search and large language models.
 
-Knowledge workers spend significant time searching across documents and notes.
+This project explores how retrieval-augmented generation (RAG) systems can improve knowledge discovery workflows.
 
-## Solution
+---
 
-A retrieval-augmented system that indexes documents and allows natural language queries.
+## Product Context
 
-## Core Technologies
+Knowledge workers spend significant time searching across internal documentation, reports, PDFs, and knowledge bases.
 
-* Retrieval pipelines using LangChain
-* Vector search via Chroma
+Traditional keyword search often fails to capture semantic meaning and context.
 
-## Key Capabilities
+AI-powered retrieval systems can significantly reduce the time required to locate relevant information and synthesize insights.
 
-* document ingestion
-* semantic search
-* AI-generated answers with context
-* knowledge summarization
+---
 
-## Product Design Questions Explored
+## Target Users
 
-* How should AI systems cite sources?
-* What level of retrieval transparency builds user trust?
-* How should AI assistants present uncertain answers?
+• Analysts
+• Researchers
+• Knowledge workers
+• Enterprise teams managing document repositories
+
+---
+
+## Product Hypothesis
+
+A retrieval-augmented AI assistant that combines semantic search with LLM reasoning can significantly improve knowledge discovery speed and answer quality.
+
+---
+
+## Core Capabilities
+
+• Document ingestion
+• Semantic search across documents
+• Context-aware answer generation
+• Summarization of document sections
+• Retrieval-based responses with citations
+
+---
+
+## Architecture
+
+User Query
+↓
+Retriever
+↓
+Vector Database (Chroma)
+↓
+Relevant Document Chunks
+↓
+LLM (DeepSeek via Ollama)
+↓
+Answer + Source Citations
+
+---
+
+## Product Design Considerations
+
+How should AI assistants present citations to build trust?
+
+How do we communicate uncertainty in AI-generated responses?
+
+What mechanisms reduce hallucinations?
+
+How should knowledge assistants handle outdated documents?
+
+---
+
+## Success Metrics
+
+• Answer accuracy
+• Retrieval relevance
+• Query latency
+• User trust in responses
+• Time saved in knowledge discovery workflows
+
+---
 
 ## Future Work
 
-* multi-document reasoning
-* structured knowledge extraction
-* research workflows
+• Multi-document reasoning
+• Knowledge graph extraction
+• Research workflow automation
+• Improved citation transparency
